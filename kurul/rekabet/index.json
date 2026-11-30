@@ -1798,19 +1798,19 @@
    "dosya": "0449.json"
   },
   "450": {
-   "adet": 11,
+   "adet": 14,
    "dosya": "0450.json"
   }
  },
  "geri_sayfa": 1048,
  "arsiv_tamam": true,
- "guncelleme": "2026-11-29 22:12",
- "toplam": 10524,
- "son_sayfa": 1054,
+ "guncelleme": "2026-11-30 13:47",
+ "toplam": 10527,
+ "son_sayfa": 1055,
  "_sayfa_hata": 0,
  "son_calisma": {
-  "yeni": 0,
+  "yeni": 3,
   "hata": 0,
-  "dakika": 0.0
+  "dakika": 0.1
  }
 }
