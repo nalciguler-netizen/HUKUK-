@@ -1,5 +1,5 @@
 Tarih aralığı: 28.11.2026 - 05.12.2026
-aym-bb: 2452 karakter, 0 karar bağlantısı (https://kararlarbilgibankasi.anayasa.gov.tr/)
-aym-bb-ara: HATA HTTPError HTTP Error 404: Not Found (https://kararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=28.11.2026&KararTarihiBitis=05.12.2026)
-aym-norm: 2452 karakter, 0 karar bağlantısı (https://normkararlarbilgibankasi.anayasa.gov.tr/)
-aym-norm-ara: HATA HTTPError HTTP Error 404: Not Found (https://normkararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=28.11.2026&KararTarihiBitis=05.12.2026)
+aym-bb: HATA URLError <urlopen error timed out> (https://kararlarbilgibankasi.anayasa.gov.tr/)
+aym-bb-ara: HATA URLError <urlopen error timed out> (https://kararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=28.11.2026&KararTarihiBitis=05.12.2026)
+aym-norm: HATA URLError <urlopen error timed out> (https://normkararlarbilgibankasi.anayasa.gov.tr/)
+aym-norm-ara: HATA URLError <urlopen error timed out> (https://normkararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=28.11.2026&KararTarihiBitis=05.12.2026)
