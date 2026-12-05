@@ -1808,13 +1808,13 @@
  },
  "geri_sayfa": 1048,
  "arsiv_tamam": true,
- "guncelleme": "2026-12-05 12:20",
+ "guncelleme": "2026-12-05 22:21",
  "toplam": 10546,
  "son_sayfa": 1056,
  "_sayfa_hata": 0,
  "son_calisma": {
-  "yeni": 1,
+  "yeni": 0,
   "hata": 0,
-  "dakika": 0.1
+  "dakika": 0.0
  }
 }
