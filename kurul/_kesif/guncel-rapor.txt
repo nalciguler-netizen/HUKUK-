@@ -1,5 +1,5 @@
-Tarih aralığı: 24.12.2026 - 31.12.2026
+Tarih aralığı: 25.12.2026 - 01.01.2027
 aym-bb: 2452 karakter, 0 karar bağlantısı (https://kararlarbilgibankasi.anayasa.gov.tr/)
-aym-bb-ara: HATA HTTPError HTTP Error 404: Not Found (https://kararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=24.12.2026&KararTarihiBitis=31.12.2026)
+aym-bb-ara: HATA HTTPError HTTP Error 404: Not Found (https://kararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=25.12.2026&KararTarihiBitis=01.01.2027)
 aym-norm: 2452 karakter, 0 karar bağlantısı (https://normkararlarbilgibankasi.anayasa.gov.tr/)
-aym-norm-ara: HATA HTTPError HTTP Error 404: Not Found (https://normkararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=24.12.2026&KararTarihiBitis=31.12.2026)
+aym-norm-ara: HATA HTTPError HTTP Error 404: Not Found (https://normkararlarbilgibankasi.anayasa.gov.tr/Ara?KararTarihiBaslangic=25.12.2026&KararTarihiBitis=01.01.2027)
